@@ -1,6 +1,6 @@
-streamlit==1.29.0  
-pandas==1.5.3      
-plotly==5.8.0
+streamlit==1.54.0
+pandas==2.2.3
+plotly==5.24.1
 numpy 
 wordcloud
 matplotlib
